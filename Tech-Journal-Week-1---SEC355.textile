@@ -1,0 +1,25 @@
+This week, we began by setting up Chrome Remote Desktop on our Kali VM as well as setting up wireguard on the same Kali VM.
+
+SETUP REMOTE DESKTOP
+
+-First Power on your Kali machine
+-Once the VM is running login with the default credentials for the Kali box that your professor has for you
+-After logging into your Kali machine, make sure that your NetworkManager is on
+-By making sure that the NetworkManager service has started, you can proceed with the lab
+-To turn the NetworkManager service on, type in the command systemctl start NetworkManager
+-Once you have confirmed that you are connected to the internet, go to the remotedesktop.google.com/access/ site
+-I would recommend creating a new google account for this so the Kali box will not be linked to your school google account
+-After doing that, set up remote access by either following along with the command in the video or by adding the extension from the remotedesktop site
+-Follow along with the prompts to set up the remote desktop and make sure that you remember the PIN you set to connect to this machine
+-After doing this you can now remote desktop to the Kali machine from your own computer through Google Chrome
+
+SETTING UP WIREGUARD
+
+-First, you will want to run the command sudo apt install wireguard
+-This will install Wireguard 
+-Once it is installed, you will want to copy the conf file from your desktop to the wireguard folder 
+-The command for this is sudo cp ~/Desktop/wg0.conf /etc/wireguard
+-Once this command is run and completed, you then need to have wireguard up, to do this run the command 
+-sudo wg-quick up wg0
+-This adds a VPN to your network so that when you need to you can access the targeted boxes for the class
+
