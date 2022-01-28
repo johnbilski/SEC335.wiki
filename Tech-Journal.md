@@ -1,1 +1,0 @@
-This is the folder for the tech journal for SEC335
