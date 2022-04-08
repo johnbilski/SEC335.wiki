@@ -1,0 +1,3 @@
+To generate a weevely php file I used the command weevely <password set> <name of file> This allowed me to generate a weevely on my host machine. From there I then uploaded it to the FTP server for pippin then ran this command to use the webshell weevely <path to the webshell> <password set on webshell>
+
+This assignment was not too bad for me as I was able to locate and understand weevely documentation fairly easily so due to that I did not have much trouble on this assignment at all. 
